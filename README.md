@@ -1,14 +1,16 @@
 # cibil-scorecard-math
 
+> **Live Editorial Feature:** Read the Bloomberg-style interactive magazine article with visual equation cards and architecture diagrams at [personalchandrashekhar-star.github.io/cibil-scorecard-math](https://personalchandrashekhar-star.github.io/cibil-scorecard-math/)
+
 A pure-Python (zero external dependencies) statistical reconstruction of a hypothetical RBI-regulated **TransUnion CIBIL v3 / CreditVision** consumer credit scorecard (`300–900` scale), accompanied by a Karpathy-style `autoresearch.py` loop benchmarked on a **50,000-borrower synthetic** Indian retail bureau panel and a 26-test `unittest` mathematical invariant suite.
 
 > **Disclaimer:** Exact production coefficients, binning cutoffs, and training labels used by TransUnion CIBIL remain confidential. This repository models how an RBI-regulated bureau scorecard **should** work from first principles using public statistical methodology. All simulated cohorts are synthetic.
 
 ## Files
-- **`scorecard.py`** — Zero-dependency reference scorer implementing segmented routing (`NTC -1/NH`, thin-file `1–5`, `300–900`), input validation, exponential DPD decay, 6-month OLS balance slope, Laplace-smoothed WoE bins, PDO scaling (`Target 700 @ 50:1 odds, PDO = 40`), human-readable `RC01–RC05` reason codes, and `--trace` arithmetic walkthrough mode. Uses illustrative hardcoded `BETAS` and `LAMBDA_DECAY = 0.08` (distinct from `autoresearch.py`'s fitted Ridge IRLS weights).
-- **`autoresearch.py`** — Iterative mutation/promotion experiment loop (`30,000` train + `20,000` drifted out-of-time validation borrowers) testing static 4-bucket snapshots vs. DPD recency decay vs. 8-feature CreditVision trended attributes vs. exact PAVA monotonic binning vs. Ridge L2 regularization via Newton-Raphson IRLS, plus tie-invariant midrank AUC/KS, 10-decile KS cutoff table, Murphy Brier decomposition, multi-cohort PSI drift stress testing, and Reject Inference (`Oracle` vs `KGB` vs `Fuzzy Augmentation` vs `Parceling`).
-- **`tests/test_scorecard.py`** — 26 pure-stdlib `unittest` checks covering bounds/routing, input validation, exact `+40.0` PDO doubling invariant, strict monotonicity, intercept-shift reason-code invariance, PAVA empty-bin `(0,0)` non-corruption, row-permutation-invariant AUC/KS under heavy ties, Brier decomposition identity, weighted IRLS vs row duplication, reject inference smoke check, and `--trace` CLI smoke test.
-- **`experiments.tsv`** — Complete run-by-run log (`\n` line endings) of AUC, Gini, KS, Brier Score, ECE, and PSI.
+- **`scorecard.py`**: Zero-dependency reference scorer implementing segmented routing (`NTC -1/NH`, thin-file `1–5`, `300–900`), input validation, exponential DPD decay, 6-month OLS balance slope, Laplace-smoothed WoE bins, PDO scaling (`Target 700 @ 50:1 odds, PDO = 40`), human-readable `RC01–RC05` reason codes, and `--trace` arithmetic walkthrough mode. Uses illustrative hardcoded `BETAS` and `LAMBDA_DECAY = 0.08` (distinct from `autoresearch.py`'s fitted Ridge IRLS weights).
+- **`autoresearch.py`**: Iterative mutation/promotion experiment loop (`30,000` train + `20,000` drifted out-of-time validation borrowers) testing static 4-bucket snapshots vs. DPD recency decay vs. 8-feature CreditVision trended attributes vs. exact PAVA monotonic binning vs. Ridge L2 regularization via Newton-Raphson IRLS, plus tie-invariant midrank AUC/KS, 10-decile KS cutoff table, Murphy Brier decomposition, multi-cohort PSI drift stress testing, and Reject Inference (`Oracle` vs `KGB` vs `Fuzzy Augmentation` vs `Parceling`).
+- **`tests/test_scorecard.py`**: 26 pure-stdlib `unittest` checks covering bounds/routing, input validation, exact `+40.0` PDO doubling invariant, strict monotonicity, intercept-shift reason-code invariance, PAVA empty-bin `(0,0)` non-corruption, row-permutation-invariant AUC/KS under heavy ties, Brier decomposition identity, weighted IRLS vs row duplication, reject inference smoke check, and `--trace` CLI smoke test.
+- **`experiments.tsv`**: Complete run-by-run log (`\n` line endings) of AUC, Gini, KS, Brier Score, ECE, and PSI.
 
 ## Quick Run
 ```bash
@@ -96,11 +98,11 @@ Simulated legacy underwriting cutoff accepts `20,841` borrowers and censors `9,1
 *Key insight:* Self-scored **Fuzzy Augmentation** using KGB's own `p_bad` is an exact MLE fixed point (expected gradient is zero on rejected rows), so AUC/Brier/ECE match KGB while realigning the reference score distribution (`PSI: 0.2976 -> 0.0036`). **Parceling** with a `1.25x` prudence uplift recovers `+0.0008` AUC and reduces ECE (`0.01048 -> 0.00683`).
 
 ## Core Mathematical Building Blocks
-- **Weight of Evidence & Information Value** — Alan Turing & I.J. Good (1940s); Kullback & Leibler (1951)
-- **Logistic Regression, MLE & IRLS** — Fisher (1922); Berkson (1944); Cox (1958); Nelder & Wedderburn (1972)
-- **L2 Ridge Regularization** — Hoerl & Kennard (1970)
-- **PDO Linear Scaling (300–900)** — Fair & Isaac (1956); Siddiqi (2006)
-- **Pool-Adjacent-Violators (PAVA)** — Isotonic regression for monotonic bin bad rates
-- **Brier Score, Murphy Decomposition & ECE** — Brier (1950); Murphy (1973)
-- **KS, Gini & PSI** — Kolmogorov & Smirnov (1933/1939); Gini (1912); Jeffreys (1946)
-- **Reject Inference (Fuzzy Augmentation & Parceling)** — Hand & Henley (1993); Banasik & Crook (2007)
+- **Weight of Evidence & Information Value**: Alan Turing & I.J. Good (1940s); Kullback & Leibler (1951)
+- **Logistic Regression, MLE & IRLS**: Fisher (1922); Berkson (1944); Cox (1958); Nelder & Wedderburn (1972)
+- **L2 Ridge Regularization**: Hoerl & Kennard (1970)
+- **PDO Linear Scaling (300–900)**: Fair & Isaac (1956); Siddiqi (2006)
+- **Pool-Adjacent-Violators (PAVA)**: Isotonic regression for monotonic bin bad rates
+- **Brier Score, Murphy Decomposition & ECE**: Brier (1950); Murphy (1973)
+- **KS, Gini & PSI**: Kolmogorov & Smirnov (1933/1939); Gini (1912); Jeffreys (1946)
+- **Reject Inference (Fuzzy Augmentation & Parceling)**: Hand & Henley (1993); Banasik & Crook (2007)

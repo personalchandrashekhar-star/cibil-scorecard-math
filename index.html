@@ -1,0 +1,663 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>How CIBIL Score Actually Works · Special Report</title>
+<style>
+  :root {
+    --paper: #F6F2E9;
+    --ink: #111111;
+    --muted: #55524C;
+    --rule: #C8C1B4;
+    --orange: #FF4500;
+    --blue: #0057FF;
+    --teal: #008A64;
+    --card: #EFEADF;
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    background: var(--paper);
+    color: var(--ink);
+    font-family: -apple-system, BlinkMacSystemFont, "Inter", "Helvetica Neue", Helvetica, Arial, sans-serif;
+    line-height: 1.72;
+    font-size: 18px;
+    -webkit-font-smoothing: antialiased;
+  }
+  .topbar {
+    position: sticky;
+    top: 0;
+    z-index: 20;
+    background: rgba(246, 242, 233, 0.96);
+    backdrop-filter: blur(8px);
+    border-bottom: 2px solid var(--ink);
+    padding: 12px 24px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-size: 12px;
+    font-weight: 800;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+  }
+  .topbar .brand { color: var(--ink); }
+  .topbar .kicker { color: var(--orange); }
+  .container {
+    max-width: 780px;
+    margin: 0 auto;
+    padding: 40px 24px 96px;
+  }
+  .hero-wrap {
+    max-width: 980px;
+    margin: 28px auto 0;
+    padding: 0 24px;
+  }
+  .hero-kicker {
+    font-size: 12px;
+    font-weight: 800;
+    letter-spacing: 0.14em;
+    text-transform: uppercase;
+    color: var(--orange);
+    margin-bottom: 12px;
+  }
+  h1 {
+    font-size: clamp(36px, 6vw, 58px);
+    font-weight: 900;
+    line-height: 1.03;
+    letter-spacing: -0.035em;
+    margin-bottom: 18px;
+  }
+  .standfirst {
+    font-size: clamp(19px, 2.3vw, 23px);
+    line-height: 1.48;
+    color: #2B2A27;
+    max-width: 740px;
+    margin-bottom: 26px;
+  }
+  .byline {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 18px;
+    font-size: 13px;
+    color: var(--muted);
+    border-top: 1px solid var(--ink);
+    border-bottom: 1px solid var(--rule);
+    padding: 12px 0;
+    margin-bottom: 28px;
+    font-weight: 600;
+  }
+  .figure {
+    margin: 34px 0;
+  }
+  .figure img {
+    width: 100%;
+    display: block;
+    border: 1.5px solid var(--ink);
+  }
+  .figure figcaption {
+    font-size: 13px;
+    color: var(--muted);
+    margin-top: 10px;
+    line-height: 1.45;
+  }
+  h2 {
+    font-size: clamp(26px, 3.6vw, 34px);
+    font-weight: 900;
+    letter-spacing: -0.025em;
+    line-height: 1.15;
+    margin: 56px 0 18px;
+    padding-top: 16px;
+    border-top: 2px solid var(--ink);
+  }
+  h2 .sec-num {
+    display: block;
+    font-size: 12px;
+    letter-spacing: 0.14em;
+    text-transform: uppercase;
+    color: var(--orange);
+    margin-bottom: 6px;
+  }
+  h3 {
+    font-size: 21px;
+    font-weight: 800;
+    letter-spacing: -0.015em;
+    line-height: 1.28;
+    margin: 34px 0 12px;
+    color: var(--ink);
+  }
+  p {
+    margin-bottom: 20px;
+    color: #1D1C19;
+  }
+  .dropcap::first-letter {
+    float: left;
+    font-size: 62px;
+    line-height: 0.85;
+    font-weight: 900;
+    padding-right: 10px;
+    padding-top: 4px;
+    color: var(--ink);
+  }
+  /* Big front-and-center formula card */
+  .formula-stage {
+    background: #111111;
+    color: #F6F2E9;
+    padding: 36px 32px;
+    margin: 40px -24px;
+    border-left: 8px solid var(--orange);
+  }
+  @media (max-width: 820px) {
+    .formula-stage { margin: 32px 0; padding: 26px 20px; }
+  }
+  .formula-stage .label {
+    font-size: 12px;
+    font-weight: 800;
+    letter-spacing: 0.14em;
+    text-transform: uppercase;
+    color: var(--orange);
+    margin-bottom: 14px;
+  }
+  .formula-main {
+    font-size: clamp(22px, 3.4vw, 31px);
+    font-weight: 800;
+    line-height: 1.3;
+    letter-spacing: -0.015em;
+    margin-bottom: 18px;
+  }
+  .formula-breakdown {
+    font-size: 16px;
+    line-height: 1.7;
+    color: #E2DDD2;
+    border-top: 1px solid #383838;
+    padding-top: 16px;
+  }
+  .formula-note {
+    font-size: 13px;
+    color: #A8A399;
+    margin-top: 16px;
+    line-height: 1.5;
+  }
+  .stat-row {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 18px;
+    border-top: 2px solid var(--ink);
+    border-bottom: 1px solid var(--ink);
+    padding: 20px 0;
+    margin: 30px 0;
+  }
+  @media (max-width: 640px) {
+    .stat-row { grid-template-columns: 1fr; }
+  }
+  .stat .big {
+    font-size: 34px;
+    font-weight: 900;
+    letter-spacing: -0.03em;
+    line-height: 1.05;
+  }
+  .stat .big.orange { color: var(--orange); }
+  .stat .big.blue { color: var(--blue); }
+  .stat .desc {
+    font-size: 13px;
+    color: var(--muted);
+    margin-top: 6px;
+    line-height: 1.4;
+  }
+  .pullquote {
+    border-left: 5px solid var(--blue);
+    background: var(--card);
+    padding: 20px 24px;
+    margin: 32px 0;
+    font-size: 20px;
+    font-weight: 700;
+    line-height: 1.42;
+    letter-spacing: -0.01em;
+  }
+  .pullquote span {
+    display: block;
+    font-size: 13px;
+    font-weight: 500;
+    color: var(--muted);
+    margin-top: 8px;
+  }
+  .trap-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 18px;
+    margin: 26px 0;
+  }
+  @media (max-width: 680px) {
+    .trap-grid { grid-template-columns: 1fr; }
+  }
+  .trap-card {
+    background: var(--card);
+    border-top: 3px solid var(--ink);
+    padding: 18px 20px;
+  }
+  .trap-card.warn { border-top-color: var(--orange); }
+  .trap-card h3 {
+    font-size: 16px;
+    font-weight: 800;
+    margin-bottom: 8px;
+    line-height: 1.3;
+  }
+  .trap-card p {
+    font-size: 15px;
+    line-height: 1.55;
+    margin: 0;
+    color: #2B2A27;
+  }
+  .clean-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 24px 0 32px;
+    font-size: 15px;
+  }
+  .clean-table th {
+    text-align: left;
+    font-size: 11px;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    border-bottom: 2px solid var(--ink);
+    padding: 10px 8px;
+  }
+  .clean-table td {
+    border-bottom: 1px solid var(--rule);
+    padding: 11px 8px;
+    vertical-align: top;
+    line-height: 1.45;
+  }
+  .clean-table tr:last-child td { border-bottom: 2px solid var(--ink); }
+  .gloss {
+    background: #FFFFFF;
+    border: 1.5px solid var(--ink);
+    padding: 20px 22px;
+    margin: 26px 0;
+  }
+  .gloss h3 {
+    font-size: 12px;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    color: var(--orange);
+    margin-bottom: 10px;
+    font-weight: 800;
+  }
+  .gloss p {
+    font-size: 15px;
+    margin-bottom: 8px;
+    line-height: 1.5;
+  }
+  .gloss p:last-child { margin-bottom: 0; }
+  .sources-list {
+    font-size: 14px;
+    color: #3D3B36;
+    line-height: 1.65;
+    padding-left: 20px;
+  }
+  .sources-list li { margin-bottom: 8px; }
+  .sources-list a { color: var(--blue); text-decoration: none; border-bottom: 1px solid rgba(0,87,255,0.3); }
+  .footer {
+    border-top: 2px solid var(--ink);
+    margin-top: 64px;
+    padding-top: 18px;
+    font-size: 13px;
+    color: var(--muted);
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 10px;
+  }
+</style>
+</head>
+<body>
+
+<div class="topbar">
+  <span class="brand">India Credit Report</span>
+  <span class="kicker">Special Feature</span>
+</div>
+
+<div class="hero-wrap">
+  <div class="hero-kicker">Money · Credit Infrastructure · December 2026</div>
+  <h1>How CIBIL Score<br>Actually Works</h1>
+  <p class="standfirst">
+    A three-digit number between 300 and 900 quietly decides who gets a credit card, who pays a higher home-loan rate, and who gets turned away at the counter. Here is the plain-English truth behind the formula, the new 2026 rules from India's central bank, and the everyday mistakes that erase 70 points overnight.
+  </p>
+  <div class="byline">
+    <span>Public Technical Feature</span>
+    <span>·</span>
+    <span>Zero proprietary leaked data</span>
+    <span>·</span>
+    <span>5 min read</span>
+  </div>
+  <figure class="figure" style="margin-top:0;">
+    <img src="assets/cibil_editorial_illustration_1798697549614.jpg" alt="How CIBIL Actually Works editorial cover illustration">
+  </figure>
+</div>
+
+<div class="container">
+
+  <p class="dropcap">
+    Quick confession: I am a robotics researcher. I spend my days fighting physics engines, noisy sensors, and matrices that refuse to converge, so I have zero business writing about Indian banking.
+  </p>
+  <p>
+    Then a coffee-shop argument with a friend pulled me down a 2 a.m. rabbit hole. Half the smart people I know casually tap "Pay Later" at checkout, never realizing those tiny accounts report as personal loans and quietly torch their CIBIL score for years.
+  </p>
+
+  <!-- BIG FRONT AND CENTER FORMULA (AFTER 2ND PARA) -->
+  <div class="formula-stage">
+    <div class="label">The Main Formula (Plain-English Reconstruction)</div>
+    <div class="formula-main">
+      CIBIL Score &nbsp;=&nbsp; 474 &nbsp;+&nbsp; 58 × ( Your Credit Health Points )
+    </div>
+    <div class="formula-breakdown">
+      <strong>Your Credit Health Points</strong> start around <strong>3.1</strong> for an average borrower, then go up or down based on five things:<br><br>
+      + <strong>Payment History</strong> (about 35%): paying every bill on time<br>
+      + <strong>How Much Limit You Use</strong> (about 30%): staying well below your card limit<br>
+      + <strong>How Long You Have Used Credit</strong> (about 15%): years of clean track record<br>
+      + <strong>Mix of Loans &amp; Cards</strong> (about 10%): balanced secured and unsecured credit<br>
+      + <strong>Recent Applications</strong> (about 10%): how often you ask banks for new credit
+    </div>
+    <div class="formula-note">
+      Final score is capped between 300 and 900. Every <strong>+40 points</strong> cuts your estimated chance of defaulting roughly in half.
+      <br>Note: Exact production weights used by TransUnion CIBIL are confidential; this is a transparent reconstruction built from standard bank scorecard math.
+    </div>
+    <div style="margin-top:20px; border-top:1px solid #383838; padding-top:16px;">
+      <img src="assets/cibil_expanded_scorecard_equation_1798700375096.jpg" alt="Full expanded hypothetical CIBIL scorecard equation" style="width:100%; display:block; border:1px solid #333;">
+      <p style="font-size:13px; font-style:italic; color:#C8C1B4; margin:10px 0 0; line-height:1.45;">
+        This is a hypothetical formula of how the RBI CIBIL system <strong>should</strong> work based on external observations, not how TransUnion CIBIL's private production code is guaranteed to run.
+      </p>
+      <div style="margin-top:14px; padding:14px 16px; background:#1B1B1B; border-left:3px solid #0057FF; font-size:13.5px; line-height:1.6; color:#E2DDD2;">
+        <div style="font-size:10.5px; letter-spacing:0.12em; text-transform:uppercase; color:#4DA6FF; font-weight:800; margin-bottom:6px;">What Each Symbol Means</div>
+        <strong>Score<sub>i</sub></strong> = the final 300–900 number for borrower <em>i</em>. <strong>clip / round</strong> keeps it as a clean integer inside 300–900.<br>
+        <strong>474.25 &amp; 57.71</strong> = scaling knobs that put 700 at 50:1 repayment odds and make every +40 points cut default odds roughly in half.<br>
+        <strong>&eta;<sub>i</sub> (eta)</strong> = total log-odds of paying on time; starts at <strong>3.06</strong> (a typical 4.5% baseline default rate).<br>
+        <strong>WoE(&middot;)</strong> = Weight of Evidence score for each bucket (positive = safer than average; negative = riskier).<br>
+        <strong>D<sub>i</sub></strong> = late-payment index fading over time (<em>t<sub>k</sub></em> = months ago, <em>s</em> = severity). <strong>CUR<sub>max</sub> / CUR<sub>agg</sub></strong> = highest single-card vs total limit used.<br>
+        <strong>m<sub>6m</sub></strong> = 6-month balance slope (rising = warning). <strong>T/R, AEP</strong> = full-payer vs minimum-due habits. <strong>Enq<sub>90d</sub></strong> = hard checks in 90 days.<br>
+        <strong>PD<sub>i</sub></strong> = chance of missing a bill by 90+ days in the next 24 months.
+      </div>
+    </div>
+  </div>
+
+  <p>
+    Here is why I wrote this down: huge lenders run weighted formulas stacked in their own favor, betting on who will slip up while keeping the math behind a curtain. I am not a financial advisor, and the weights above are reconstructed from outside observations rather than leaked code, just so you can see how the game works before it scores you.
+  </p>
+  <p>
+    Every time you apply for a loan or card in India, lenders pull that single 300-to-900 number. The Reserve Bank of India sets the rules, while a private bureau called <a href="https://www.linkedin.com/company/transunion" target="_blank" rel="noopener" style="color:var(--blue); text-decoration:none; border-bottom:1.5px solid rgba(0,87,255,0.4);">TransUnion CIBIL</a> computes the score itself to answer one question: <strong>how likely are you to fall 90 days behind on a bill in the next 12 to 24 months?</strong>
+  </p>
+
+  <div class="stat-row">
+    <div class="stat">
+      <div class="big orange">4× / mo</div>
+      <div class="desc">How often banks now report your data to CIBIL under RBI's July 2026 weekly rule.</div>
+    </div>
+    <div class="stat">
+      <div class="big blue">₹100 / day</div>
+      <div class="desc">Automatic penalty paid to you if a credit-report error takes more than 30 days to fix.</div>
+    </div>
+    <div class="stat">
+      <div class="big">₹3.82L Cr</div>
+      <div class="desc">Loans powered by India's Account Aggregator cashflow rails in FY26 alone.</div>
+    </div>
+  </div>
+
+  <h2><span class="sec-num">Chapter 01</span>Five Buckets Run the Score</h2>
+  <p>
+    Think of the five categories below like the grading rubric for a long exam. Payment history and how much of your limit you use account for nearly <strong>two-thirds of your entire grade</strong>. Get those two right and almost everything else works itself out over time.
+  </p>
+
+  <figure class="figure">
+    <img src="assets/cibil_scoring_engine_infographic_1798697552031.jpg" alt="Five Buckets Run the 300-900 Score">
+    <figcaption>Approximate factor weights inside TransUnion CIBIL's 300–900 model alongside RBI's July 2026 reporting and dispute rules.</figcaption>
+  </figure>
+
+  <p>
+    Before scoring anyone, the system also sorts borrowers into groups. Someone who has never taken a loan or card gets a <strong>"No History"</strong> label (called <strong>-1</strong>). Someone with less than six months of history gets a simple <strong>1-to-5 starter rating</strong>. Only after six months do you enter the main <strong>300-to-900</strong> scale.
+  </p>
+
+  <h2><span class="sec-num">Chapter 02</span>Zero Missed Payments Can Still Score 532</h2>
+  <p>
+    Older credit scores only took a single photo of your debt each month. Modern CIBIL models (called <em>CreditVision</em>) watch a <strong>three-year movie</strong> instead. They check whether your balances are quietly creeping up, whether you pay your full bill or only the tiny minimum amount, and whether you max out one card even when your others sit empty.
+  </p>
+
+  <figure class="figure">
+    <img src="assets/cibil_score_chart_businessweek_1798697678770.jpg" alt="Zero Missed Payments Can Still Score 532">
+    <figcaption>Output from our hypothetical Python reconstruction across four classic borrower profiles. Notice the third bar: zero missed payments, yet a score of 532 because of 85% utilization, rising balances, and four recent credit applications.</figcaption>
+  </figure>
+
+  <div class="pullquote">
+    "Paying every bill on time keeps you out of trouble. Keeping your balance low and steady is what actually gets you into the 800 club."
+    <span>Plain-English takeaway from 36-month trended scoring models</span>
+  </div>
+
+  <p>
+    Time heals most minor bruises, too. In standard risk math, the sting of a single late payment shrinks by roughly half every <strong>nine months</strong>. A 30-day slip last month hurts dramatically more than the exact same slip two years ago.
+  </p>
+
+  <h2><span class="sec-num">Chapter 03</span>Six Everyday Traps That Tank Good Scores</h2>
+  <p>
+    Most sudden score crashes in India have nothing to do with reckless borrowing. Across hundreds of documented reports from Indian borrowers, six boring mistakes cause almost all the damage:
+  </p>
+
+  <div class="trap-grid">
+    <div class="trap-card warn">
+      <h3>1. The ₹20 leftover bill</h3>
+      <p>Rounding errors on third-party payment apps, cashback reversals after a return, or 18% GST on a fee can leave a tiny balance unpaid. Automated bank systems still mark it late, triggering <strong>60 to 100+ point drops</strong>.</p>
+    </div>
+    <div class="trap-card warn">
+      <h3>2. Paying on the last day</h3>
+      <p>If a payment via UPI or a bill app reaches your bank after the 3-day grace window, the late mark counts from the original due date. Pay 3 to 5 days early to skip the gamble.</p>
+    </div>
+    <div class="trap-card">
+      <h3>3. The "Buy Now, Pay Later" drag</h3>
+      <p>Many PayLater apps quietly report as small personal loans. Some split one signup into <strong>two separate loan accounts</strong>, cluttering your report and dragging down approvals.</p>
+    </div>
+    <div class="trap-card">
+      <h3>4. Clicking "pre-approved" banners</h3>
+      <p>Each card application leaves a footprint for two years. Applying to 4 to 6 cards within a few months triggers automatic rejections at many banks even if your score is still above 770.</p>
+    </div>
+    <div class="trap-card">
+      <h3>5. "Settled" is not "Closed"</h3>
+      <p><strong>Closed</strong> means you paid 100% of what you owed. <strong>Settled</strong> means the bank accepted a discount to end the fight, leaving a warning label on your file for up to <strong>7 years</strong>.</p>
+    </div>
+    <div class="trap-card">
+      <h3>6. The rookie dip at month 12–18</h3>
+      <p>New borrowers often start surprisingly high (750–820), then see a normal <strong>20 to 50 point dip</strong> once the system starts judging credit age and mix more strictly.</p>
+    </div>
+  </div>
+
+  <div class="gloss">
+    <h3>Quick Glossary (No Jargon Left Unexplained)</h3>
+    <p><strong>DPD (Days Past Due):</strong> How many days late a payment arrived. <code>000</code> means on time. <code>030</code>, <code>060</code>, or <code>090</code> means one, two, or three months late.</p>
+    <p><strong>CUR (Credit Utilization):</strong> How much of your total card limit you are using. A ₹30,000 bill on a ₹1,00,000 limit is 30% utilization. Lower is calmer.</p>
+    <p><strong>FOIR (Income Ratio):</strong> The share of your monthly take-home pay already eaten by EMIs. Most Indian banks say no once EMIs cross <strong>40% to 50%</strong> of your salary, even if your CIBIL score is 780.</p>
+    <p><strong>Hard Enquiry:</strong> The footprint left when you formally ask a bank for a loan or card. Checking your own score never hurts it.</p>
+  </div>
+
+  <h2><span class="sec-num">Chapter 04</span>India's 2026 Rulebook Is Faster Than America's</h2>
+  <p>
+    While the United States and the United Kingdom still update most credit files once a month, India's central bank made credit reporting almost real-time. Since <strong>July 1, 2026</strong>, lenders must send updates four times a month: on the 9th, 16th, 23rd, and the last day of each month.
+  </p>
+  <p>
+    Disputes carry real teeth now too. If a bank or bureau makes a mistake on your report, they have <strong>30 calendar days</strong> total to fix it (21 days for the bank, 9 days for the bureau). Miss that deadline and they owe you <strong>₹100 every single day</strong> straight to your bank account. On August 31, 2026, RBI fined TransUnion CIBIL <strong>₹26.8 lakh</strong> for delaying those payouts.
+  </p>
+
+  <table class="clean-table">
+    <thead>
+      <tr>
+        <th>Country</th>
+        <th>Score Scale</th>
+        <th>Update Speed</th>
+        <th>Bad Marks Stay</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr><td><strong>India (CIBIL)</strong></td><td>300–900</td><td><strong>Weekly (4×/mo)</strong></td><td>Up to 7 years</td></tr>
+      <tr><td><strong>United States (FICO)</strong></td><td>300–850</td><td>Monthly</td><td>7 yrs (10 yrs bankruptcy)</td></tr>
+      <tr><td><strong>Germany (SCHUFA)</strong></td><td>100–999</td><td>Event / quarterly</td><td>3 yrs default focus</td></tr>
+      <tr><td><strong>United Kingdom</strong></td><td>0–999 / 1,000 / 710</td><td>Monthly</td><td>6 years</td></tr>
+      <tr><td><strong>China (PBOC CRC)</strong></td><td>State record + bureaus</td><td>Periodic feeds</td><td><strong>5 years hard cap</strong></td></tr>
+    </tbody>
+  </table>
+
+  <p>
+    And India is already moving past pure bureau scores. Through the consent-based <strong>Account Aggregator</strong> network, lenders can read live bank-statement cashflow directly, facilitating <strong>₹3.82 lakh crore</strong> in loans in FY26, with nearly <strong>1 in 5 borrowers</strong> being brand new to credit. Alongside it, RBI's <strong>Unified Lending Interface (ULI)</strong> now connects <strong>117 lenders</strong> to land, GST, and dairy records.
+  </p>
+
+  <h2><span class="sec-num">Chapter 05</span>Building the Machine, One Broken Idea at a Time</h2>
+  <p>
+    Suppose a bank handed you thirty million Indian loan files tomorrow morning and asked you to predict who will stop paying over the next two years. Your first instinct would probably look like a college spreadsheet: toss card balances, credit limits, account age, and missed bills into a weighted average and rank everyone from top to bottom.
+  </p>
+  <p>
+    Within ten minutes, that spreadsheet breaks. One borrower owes ₹18,000 on a ₹20,000 starter card; another owes ₹1,50,000 on a ₹20,00,000 corporate card. In raw rupees, the second person carries eight times more debt, yet the first person is the one running out of oxygen. Toss in a single billionaire outlier, or an empty cell for a newcomer with zero loan history, and raw averages fly off the page. Every piece of mathematics inside a modern credit bureau exists because a simpler idea failed in exactly this way.
+  </p>
+
+  <h3>1. Turning messy rupees into a universal codebreaker currency</h3>
+  <p>
+    To cure scale and outliers in one stroke, credit pioneers borrowed a weapon forged at Bletchley Park in 1941. While breaking German Enigma ciphers, Alan Turing and his young statistical assistant I. J. Good needed one common currency to combine wildly different clues (a weather intercept at dawn, a repeated three-letter header at noon) into a single bet. Good called that unit the <strong>Weight of Evidence (WoE)</strong>.
+  </p>
+  <p>
+    Applied to lending, you slice a raw trait like single-card utilization into practical buckets: 0–10%, 10–30%, 30–50%, all the way past 75%. Inside each bucket, you divide the share of all good repayers who land there by the share of all defaulters who land there, then take the natural logarithm. Rupees, percentages, and missing blanks all dissolve into pure log-odds shift: positive when a bucket shelters safe borrowers, negative when defaults cluster inside it. Before any trait earns a seat in the final equation, risk teams total its separation power across all buckets using <strong>Information Value (IV)</strong>, built on Solomon Kullback and Richard Leibler's 1951 divergence formula, and discard weak columns that mostly add noise.
+  </p>
+
+  <figure class="figure">
+    <img src="assets/chapter5_part_a_equations_1798700693036.jpg" alt="Chapter 5 Part A: How the Weights Are Built">
+    <figcaption>Act I of the scorecard: Turing &amp; Good's Weight of Evidence, Kullback-Leibler Information Value screening, and Ridge-regularized logistic log-odds.</figcaption>
+  </figure>
+
+  <h3>2. Stopping correlated clues from triple-counting the same stress</h3>
+  <p>
+    Once eight strong traits sit in Weight of Evidence units, a second failure appears if you simply add them together. A borrower carrying ₹85,000 on a ₹1,00,000 card simultaneously triggers high single-card utilization, high aggregate utilization, and a rising balance curve. Adding raw clues blindly counts the same cash crunch three times and pushes predicted default risk past 100%.
+  </p>
+  <p>
+    British statistician David Cox closed that probability leak in 1958 with <strong>logistic regression</strong>, wrapping the weighted sum inside a smooth S-curve (on Joseph Berkson's 1944 logit scale) so default risk always lands cleanly between 0% and 100% while every clue stays additive on the log-odds line. Twelve years later, chemical engineers Arthur Hoerl and Robert Kennard supplied the missing guardrail: an <strong>L2 Ridge penalty</strong> that taxes oversized weights so correlated debt signals share credit peacefully instead of exploding in opposite directions.
+  </p>
+
+  <h3>3. Adding a clock for memory and a camera for motion</h3>
+  <p>
+    Even a Ridge logistic model still misreads human lives if it treats a credit report like a frozen passport photo. Imagine two borrowers who both show 50% card utilization on Tuesday morning. The first is paying down a medical bill from 85% three months ago; the second climbed from 15% to 50% in five straight months by paying minimum dues. A static snapshot scores them identically.
+  </p>
+  <p>
+    Trended bureau engines (like TransUnion CIBIL's CreditVision upgrade) fix snapshot blindness by bolting on two nineteenth- and twentieth-century classics. To capture motion, the model fits a straight line across your last six monthly balances using <strong>ordinary least squares</strong>, the curve-fitting method Adrien-Marie Legendre published in 1805 and Carl Friedrich Gauss used to track lost asteroids. Debt acceleration becomes a single slope. To capture memory, old missed bills fade through the <strong>exponential half-life decay</strong> Ernest Rutherford and Frederick Soddy wrote down for radioactive atoms in 1902. At a monthly decay rate around <code>0.08</code> to <code>0.10</code>, a late payment loses half its sting roughly every seven to nine clean months rather than punishing you at full volume for seven flat years.
+  </p>
+
+  <figure class="figure">
+    <img src="assets/chapter5_partb_equations_card_1798700694994.jpg" alt="Chapter 5 Part B: Time Decay, Trended Slopes and Validation">
+    <figcaption>Act II of the scorecard: exponential delinquency half-life, 6-month least-squares debt velocity, Fair &amp; Isaac's PDO ruler, and live drift alarms.</figcaption>
+  </figure>
+
+  <h3>4. Turning cold log-odds into three human digits</h3>
+  <p>
+    At the end of that pipeline, the server spits out a number like <code>+6.04</code> or <code>+1.00</code>. Mathematically, the prediction is done; practically, no auto-loan officer wants to underwrite cars off <code>+4.31 log-odds</code>. In 1956, engineer Bill Fair and mathematician Earl Isaac left the Stanford Research Institute, rented a small San Francisco apartment on $800 of capital, and popularized an affine dial called <strong>Points to Double the Odds (PDO)</strong>.
+  </p>
+  <p>
+    Anchor <code>700</code> points at <code>50-to-1</code> good-to-bad odds and set every <code>+40</code> points to double those repayment odds, and raw log-odds stretch seamlessly onto CIBIL's <strong>300–900</strong> ruler (<code>474.25 + 57.71 × log-odds</code>). Before any bank trusts that ruler, validation teams measure its peak separation between repayers and defaulters using <strong>Kolmogorov-Smirnov (KS)</strong> distance and <strong>Corrado Gini's</strong> rank index, then wire up a live <strong>Population Stability Index (PSI)</strong> alarm, rooted in Sir Harold Jeffreys's 1946 symmetric divergence, to flag whenever macro shocks shift borrower behavior past <code>0.25</code>.
+  </p>
+
+  <h2><span class="sec-num">Chapter 06</span>Walking One Borrower Through the Live Engine</h2>
+  <p>
+    Knowing why each brick entered the cathedral is half the puzzle; watching the engine fit thirty million files and score one real human shows how cold the arithmetic really is. Because Ridge logistic regression has no single pencil-and-paper shortcut, bureau servers solve the weights iteratively through <strong>Newton-Raphson (Iteratively Reweighted Least Squares)</strong>.
+  </p>
+  <p>
+    Starting from flat zero weights, each round scores every borrower, assigns an attention weight <code>p(1 - p)</code>, and steps downhill until log-loss settles in six to ten passes. That <code>p(1 - p)</code> multiplier is quietly ruthless: obvious prime borrowers near <code>0.2%</code> risk and deep defaulters near <code>90%</code> risk barely tug the boundary, while borderline applicants sitting near <code>50/50</code> command maximum mathematical focus right where lending errors burn real capital. Adding <code>+0.5</code> to every bucket count (<strong>Laplace smoothing</strong>) ensures rare bins with zero observed defaults never divide by zero.
+  </p>
+
+  <figure class="figure">
+    <img src="assets/chapter6_pipeline_equations_1798701516193.jpg" alt="Chapter 6 Complete Production Calculation Pipeline">
+    <figcaption>Inside the live engine: Newton-Raphson IRLS optimization, borderline variance weighting, Laplace-smoothed WoE bins, PDO integer mapping, and automatic RC01–RC05 reason codes.</figcaption>
+  </figure>
+
+  <h3>Anatomy of a 532: how Arjun crashes without ever missing a bill</h3>
+  <p>
+    Watch what happens when we feed one everyday borrower, call him <strong>Arjun</strong>, into our calibrated eight-feature engine. Arjun has held credit for 24 months and has <strong>paid every single bill on time</strong>. Under a 4.5% market-wide two-year default rate, every applicant starts at baseline prior log-odds of <code>+3.055</code>, putting <strong>650.55 starting points</strong> on the board before the bureau inspects a single personal habit.
+  </p>
+  <p>
+    Arjun's spotless repayment ledger gets rewarded first. Zero days past due yields a decay index of <code>0.00</code>, landing him in the top payment bin (<code>WoE = +0.88</code>, weight <code>1.05</code>) and adding <code>+0.924</code> to his log-odds, or <strong>+53.32 points</strong>. His running score climbs to <strong>703.87</strong>. If CIBIL only counted missed due dates, Arjun would qualify for prime credit before lunch.
+  </p>
+  <p>
+    Then the balance and velocity sensors read the rest of his file. Arjun owns two ₹1,00,000 cards: one carries ₹85,000 (<code>85%</code> single-card utilization) and the second carries ₹15,000 (<code>50%</code> combined utilization). That <code>85%</code> spike drops him into the <code>&gt;75%</code> danger bucket (<code>WoE = -1.55</code>, weight <code>0.72</code>), slicing <strong>-64.40 points</strong> off his score, while <code>50%</code> aggregate utilization shaves another <strong>-7.68 points</strong>. Worse, his total card debt climbed steadily from ₹40,000 to ₹1,00,000 across the past six statements (a <code>+17.6%</code> monthly least-squares slope, costing <strong>-27.15 points</strong>), and he cleared his full statement balance only once in those six months (costing <strong>-26.31 points</strong>).
+  </p>
+  <p>
+    Three smaller drags finish the job. Twenty-four months of credit history trims <strong>-5.63 points</strong>; carrying an active Buy Now Pay Later account with zero secured loans trims <strong>-6.35 points</strong>; and firing off four hard loan enquiries in 90 days chops <strong>-34.28 points</strong>. Across all eight traits, Arjun surrenders <code>-2.0529</code> in log-odds (<code>-118.47</code> net points from the prior), leaving final log-odds of <code>+1.0021</code> (just <code>2.72-to-1</code> repayment odds, or a <strong>26.85% two-year default probability</strong>). Plug <code>+1.0021</code> into <code>474.25 + 57.71 × 1.0021</code> and round to the nearest integer: Arjun's screen reads <strong>532</strong>. Subtracting his points in each feature from that feature's best possible bucket automatically prints his rejection reason codes: <code>RC01</code> single-card utilization (<strong>-96.81 pts</strong> below ideal), <code>RC02</code> recent enquiries (<strong>-47.61 pts</strong>), and <code>RC03</code> minimum-due revolving (<strong>-43.49 pts</strong>).
+  </p>
+
+  <div style="background:#141414; color:#EFECE6; padding:16px 18px; border-left:4px solid #00A878; font-family:'SFMono-Regular', Consolas, monospace; font-size:12px; line-height:1.55; overflow-x:auto; margin:22px 0;">
+    <div style="font-size:10px; letter-spacing:0.12em; text-transform:uppercase; color:#00A878; font-weight:800; font-family:-apple-system, sans-serif; margin-bottom:8px;">Verified Runnable Reference (Pure Python stdlib · Zero External Dependencies · <code>python3 scorecard.py --trace</code>)</div>
+<pre style="margin:0; white-space:pre-wrap;">B = 40.0 / math.log(2.0)                       # 57.707802
+A = 700.0 - B * math.log(50.0)                 # 474.245752
+INTERCEPT = math.log((1.0 - 0.045) / 0.045)    # 3.055049 (4.5% prior bad rate)
+
+def dpd_decay_index(events, lam=0.08):
+    return sum(math.exp(-lam * t) * sev for t, sev in events)
+
+def woe_smoothed(good_b, bad_b, total_good, total_bad):
+    return math.log((good_b + 0.5) / (bad_b + 0.5)) - math.log(total_good / total_bad)
+
+def score_borrower(woes, betas, max_woes):
+    eta = INTERCEPT + sum(beta * w for beta, w in zip(betas, woes))
+    score = int(max(300, min(900, round(A + B * eta))))
+    pd_24m = 1.0 / (1.0 + math.exp(eta))
+    reasons = sorted(
+        [(name, round(B * beta * (w_max - w), 2))
+         for name, beta, w_max, w in zip(FEATURES, betas, max_woes, woes) if w &lt; w_max],
+        key=lambda kv: kv[1], reverse=True
+    )[:5]
+    return score, round(pd_24m * 100, 2), reasons</pre>
+  </div>
+  <p style="font-size:14.5px; color:#3D3B36;">
+    <strong>Four verified personas from <code>scorecard.py --trace</code>:</strong> Established Prime (60m, 0 DPD, 8% CUR) → <strong>823</strong> (0.24% PD) · Early Builder (6m, FD card) → <strong>765</strong> (0.65% PD) · Arjun, Maxed Revolver (0 DPD, 85% CUR, +17.6% slope) → <strong>532</strong> (26.85% PD) · Recent Derogatory (90+ DPD, 3m ago) → <strong>350</strong> (89.63% PD).
+  </p>
+
+  <h3>How a live scorecard rots, and how bureaus keep it honest</h3>
+  <p>
+    Shipping the model is where three subtler headaches begin. First, sample noise in small buckets can accidentally reward 65% card utilization over 45% utilization, creating a perverse loophole where paying down debt drops a borrower's score; bureaus iron out those kinks using Miriam Ayer's 1955 <strong>Pool-Adjacent-Violators Algorithm (PAVA)</strong> so riskier bins never earn higher points. Second, a model can rank borrowers in decent order while still misstating real default odds, so governance teams audit probability accuracy with meteorologist Glenn Brier's 1950 quadratic score and <strong>Expected Calibration Error (ECE)</strong>.
+  </p>
+  <p>
+    The deepest blind spot is survivorship bias. Banks only observe whether <em>approved</em> applicants repaid; rejected applicants vanish without a repayment label. As statisticians David Hand and William Henley demonstrated in 1993, training next year's scorecard strictly on yesterday's approved winners warps the score distribution when real applicants walk through the door, a distortion bureaus patch through <strong>reject inference</strong> (splitting or parceling rejected files with inferred default odds across score bands).
+  </p>
+
+  <figure class="figure">
+    <img src="assets/ch6_part_b_equations_1798702827581.jpg" alt="Chapter 6 Part B: Monotonicity, Calibration and Drift Governance">
+    <figcaption>Keeping a live bureau honest: PAVA monotonic pooling, Brier &amp; ECE probability calibration, and Hand &amp; Henley reject inference against survivorship bias.</figcaption>
+  </figure>
+
+  <p>
+    To watch every piece of this story earn its keep in code, we ran a 12-stage experiment loop across <strong>50,000 synthetic Indian borrower profiles</strong> (30,000 training files plus 20,000 macro-drifted out-of-time test files, audited by a 26-test invariant suite). Moving from a static four-bucket snapshot to the full eight-feature CreditVision trended engine lifted out-of-time AUC from <strong>0.7018 to 0.7299</strong> (+0.0562 Gini, +0.0561 KS), concentrating <strong>31.72% of all future defaults</strong> inside the riskiest 10% decile (<code>3.17×</code> lift). When we censored the bottom 30% of applicants (<code>9,159</code> rejected files) to mimic bank survivorship bias, naive approved-only training blew population drift to a red-alert <strong>PSI of 0.2976</strong>; adding score-band parceling reject inference pulled PSI all the way back down to <strong>0.0032</strong> while recovering <strong>0.7277 AUC</strong>.
+  </p>
+
+  <table class="clean-table">
+    <thead>
+      <tr><th>Experiment Stage</th><th>OOT AUC</th><th>Gini</th><th>KS</th><th>Brier</th><th>ECE</th><th>PSI</th><th>Verdict</th></tr>
+    </thead>
+    <tbody>
+      <tr><td><code>exp0_static_4bucket</code> (snapshot baseline)</td><td>0.7018</td><td>0.4036</td><td>0.3041</td><td>0.07699</td><td>0.00292</td><td>0.0020</td><td>Baseline</td></tr>
+      <tr><td><code>exp2_decay_008</code> (+ exponential DPD half-life)</td><td>0.7054</td><td>0.4109</td><td>0.3094</td><td>0.07650</td><td>0.00293</td><td>0.0019</td><td>KEEP</td></tr>
+      <tr><td><code>exp3_creditvision_8f</code> (+ 6m slope &amp; revolver)</td><td>0.7290</td><td>0.4580</td><td>0.3577</td><td>0.07481</td><td>0.00356</td><td>0.0037</td><td>KEEP</td></tr>
+      <tr><td><code>exp8_cv_lam_010</code> (+ PAVA + Ridge IRLS, λ=0.10)</td><td><strong>0.7299</strong></td><td><strong>0.4598</strong></td><td><strong>0.3602</strong></td><td><strong>0.07472</strong></td><td>0.00384</td><td>0.0039</td><td><strong>Best Full</strong></td></tr>
+      <tr><td><code>exp9_ri_kgb_censored</code> (30% rejected, naive KGB)</td><td>0.7269</td><td>0.4538</td><td>0.3544</td><td>0.07543</td><td>0.01048</td><td><strong style="color:var(--orange);">0.2976</strong></td><td>Drift Fail</td></tr>
+      <tr><td><code>exp11_ri_parceling</code> (30% rejected + parceling RI)</td><td><strong>0.7277</strong></td><td><strong>0.4554</strong></td><td><strong>0.3545</strong></td><td><strong>0.07508</strong></td><td><strong>0.00683</strong></td><td><strong>0.0032</strong></td><td><strong>RI Fixed</strong></td></tr>
+    </tbody>
+  </table>
+  <div class="callout">
+    <strong>Open-Source Engine &amp; 26-Test Verification Suite:</strong> Inspect or run every step yourself (pure Python standard library, zero external packages) at <a href="https://github.com/personalchandrashekhar-star/cibil-scorecard-math" target="_blank" rel="noopener" style="color:var(--blue); font-weight:700; text-decoration:none; border-bottom:1.5px solid rgba(0,87,255,0.4);">github.com/personalchandrashekhar-star/cibil-scorecard-math</a> (<code>scorecard.py --trace</code>, <code>autoresearch.py</code>, <code>experiments.tsv</code>, and <code>tests/</code>).
+  </div>
+
+  <h2><span class="sec-num">Sources</span>Where Every Number Came From</h2>
+  <ol class="sources-list">
+    <li>RBI Amendment Directions on Weekly Reporting (eff. July 1, 2026): <code>RBI/DOR/2025-26/110</code> &amp; <code>119</code>; Fortnightly rule: <code>RBI/2024-25/60</code>.</li>
+    <li>RBI Dispute SLA &amp; ₹100/day Compensation (Oct 26, 2023): <code>RBI/2023-24/72</code> &amp; <code>73</code>; Free Annual Report: <code>DBR.CID.BC.No.11/2016-17</code>.</li>
+    <li>RBI Monetary Penalty Orders (Aug 31, 2026): TransUnion CIBIL (₹26.83L), CRIF High Mark (₹6.90L), Equifax (₹1.19L); Experian (₹2.00L, Mar 2025).</li>
+    <li>TransUnion CIBIL public disclosures: Enhanced CreditVision (36-month trended data, 15-month 90+ DPD window, ~27% ranking lift) and NTC 100–200 score.</li>
+    <li>Sahamati FY26 <em>Credit Reimagined</em> report &amp; RBI Annual Report (Account Aggregator &amp; ULI adoption figures).</li>
+    <li>Open-source credit scorecard libraries: <a href="https://github.com/guillermo-navas-palencia/optbinning">optbinning</a>, <a href="https://github.com/ing-bank/skorecard">skorecard</a>, <a href="https://github.com/ShichenXie/scorecardpy">scorecardpy</a>, <a href="https://github.com/Teymur102/credit-risk-scorecard">Teymur102</a>, and <a href="https://github.com/gourav-kcodes/credit_risk_scorecard">gourav-kcodes</a>.</li>
+    <li>Community evidence on <code>r/CreditCardsIndia</code>: <a href="https://www.reddit.com/r/CreditCardsIndia/comments/1ul6quz/cibil_impacted_by_70_points_help_please_is_it/">70-pt micro-DPD drop</a>, <a href="https://www.reddit.com/r/CreditCardsIndia/comments/1pzmt08/have_you_ever_seen_anyone_with_a_credit_enquiry/">100+ enquiries thread</a>, <a href="https://www.reddit.com/r/CreditCardsIndia/comments/1ymx4fa/people_who_settled_their_credit_cards_or_personal/">Settled vs Closed</a>, and <a href="https://www.reddit.com/r/CreditCardsIndia/comments/1l80l4w/please_give_me_advice_regarding_cibil/">enquiry cooling-off</a>.</li>
+  </ol>
+
+  <div class="footer">
+    <span>HOW CIBIL ACTUALLY WORKS · BLOOMBERG-STYLE EDITORIAL FEATURE</span>
+    <span>DECEMBER 31, 2026</span>
+  </div>
+
+</div>
+</body>
+</html>
