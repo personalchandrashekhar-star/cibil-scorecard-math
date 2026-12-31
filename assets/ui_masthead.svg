@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="362" viewBox="0 0 920 362" role="img">
+  <title>How Your CIBIL Score Actually Works Masthead</title>
+  <rect x="0" y="0" width="920" height="362" fill="#F6F2E9"/>
+  <line x1="0" y1="1.5" x2="920" y2="1.5" stroke="#111111" stroke-width="3"/>
+  <text x="0" y="30" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="11.5" font-weight="800" fill="#111111" letter-spacing="1.6">BLOOMBERG-STYLE SPECIAL REPORT</text>
+  <text x="920" y="30" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="11.5" font-weight="800" fill="#FF4500" letter-spacing="1.6" text-anchor="end">DECEMBER 2026 · INDIA CREDIT</text>
+  <line x1="0" y1="44" x2="920" y2="44" stroke="#111111" stroke-width="2"/>
+  <text x="0" y="84" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="12" font-weight="800" fill="#FF4500" letter-spacing="1.8">PERSONAL FINANCE · SPECIAL INVESTIGATION</text>
+  <text x="0" y="142" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="52" font-weight="900" fill="#111111" letter-spacing="-1.6">How Your CIBIL Score</text>
+  <text x="0" y="196" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="52" font-weight="900" fill="#111111" letter-spacing="-1.6">Actually Works</text>
+  <text x="0" y="232" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="16.5" font-weight="400" fill="#2B2A27" text-anchor="start">
+    <tspan x="0" dy="0">A three-digit number between 300 and 900 quietly decides who gets a credit card, who pays a</tspan>
+    <tspan x="0" dy="24">higher home-loan rate, and who gets turned away at the counter. Here is the plain-English truth</tspan>
+    <tspan x="0" dy="24">behind the formula, India&#x27;s new 2026 weekly reporting rules, and the everyday mistakes that</tspan>
+    <tspan x="0" dy="24">erase 70 points overnight.</tspan>
+  </text>
+  <line x1="0" y1="316" x2="920" y2="316" stroke="#111111" stroke-width="1.2"/>
+  <text x="0" y="340" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="700" fill="#55524C">By Research Desk  ·  Dec 31, 2026  ·  8-Min Read  ·  Zero Jargon Edition</text>
+  <text x="920" y="340" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11" font-weight="600" fill="#008A64" text-anchor="end">PURE PYTHON · 26/26 TESTS PASS</text>
+  <line x1="0" y1="356" x2="920" y2="356" stroke="#C8C1B4" stroke-width="1"/>
+</svg>

@@ -1,0 +1,182 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="540" viewBox="0 0 920 540" role="img">
+  <title>12-Stage Credit Scorecard Benchmark Table</title>
+  <rect x="0" y="0" width="920" height="540" fill="#F6F2E9" stroke="#111111" stroke-width="1.5"/>
+  <rect x="0" y="0" width="920" height="66" fill="#111111"/>
+  <rect x="0" y="0" width="8" height="66" fill="#0057FF"/>
+  <text x="24" y="27" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="11" font-weight="800" fill="#4DA6FF" letter-spacing="1.5">12-STAGE EXPERIMENT BENCHMARK (50,000 SYNTHETIC BORROWERS)</text>
+  <text x="24" y="51" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="17" font-weight="800" fill="#F6F2E9">Out-of-Time AUC Lift (+0.0281) &amp; Reject Inference Drift Recovery</text>
+  <text x="16" y="88" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="10" font-weight="800" fill="#55524C" letter-spacing="0.9">EXPERIMENT STAGE</text>
+  <text x="230" y="88" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="10" font-weight="800" fill="#55524C" letter-spacing="0.9">λ</text>
+  <text x="284" y="88" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="10" font-weight="800" fill="#55524C" letter-spacing="0.9">MODE</text>
+  <text x="364" y="88" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="10" font-weight="800" fill="#55524C" letter-spacing="0.9">OOT AUC</text>
+  <text x="498" y="88" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="10" font-weight="800" fill="#55524C" letter-spacing="0.9">GINI</text>
+  <text x="566" y="88" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="10" font-weight="800" fill="#55524C" letter-spacing="0.9">KS</text>
+  <text x="632" y="88" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="10" font-weight="800" fill="#55524C" letter-spacing="0.9">BRIER</text>
+  <text x="716" y="88" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="10" font-weight="800" fill="#55524C" letter-spacing="0.9">PSI</text>
+  <text x="844" y="88" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="10" font-weight="800" fill="#55524C" letter-spacing="0.9" text-anchor="middle">VERDICT</text>
+  <line x1="0" y1="100" x2="920" y2="100" stroke="#111111" stroke-width="2"/>
+  <text x="16" y="121" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.5" font-weight="400" fill="#111111">exp0_static_4bucket</text>
+  <text x="230" y="121" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.5" fill="#1D1C19">0.00</text>
+  <text x="284" y="121" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="11.5" fill="#1D1C19">No</text>
+  <text x="364" y="121" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.5" font-weight="400" fill="#111111">0.7018</text>
+  <rect x="420" y="112" width="62" height="9" rx="4.5" fill="#DDD6C7"/>
+  <rect x="420" y="112" width="10.5" height="9" rx="4.5" fill="#0057FF"/>
+  <text x="498" y="121" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.5" fill="#1D1C19">0.4036</text>
+  <text x="566" y="121" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.5" fill="#1D1C19">0.3041</text>
+  <text x="632" y="121" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.5" fill="#1D1C19">0.07699</text>
+  <text x="716" y="121" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.5" font-weight="400" fill="#1D1C19">0.0020</text>
+  <rect x="800" y="107" width="88" height="19" rx="9.5" fill="#6F6A61"/>
+  <text x="844" y="120" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="10.2" font-weight="800" fill="#FFFFFF" text-anchor="middle">Baseline</text>
+  <line x1="0" y1="133" x2="920" y2="133" stroke="#C8C1B4" stroke-width="0.9"/>
+  <rect x="0" y="133" width="920" height="33" fill="#EFEADF"/>
+  <text x="16" y="154" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.5" font-weight="400" fill="#111111">exp1_decay_004</text>
+  <text x="230" y="154" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.5" fill="#1D1C19">0.04</text>
+  <text x="284" y="154" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="11.5" fill="#1D1C19">No</text>
+  <text x="364" y="154" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.5" font-weight="400" fill="#111111">0.7045</text>
+  <rect x="420" y="145" width="62" height="9" rx="4.5" fill="#DDD6C7"/>
+  <rect x="420" y="145" width="14.7" height="9" rx="4.5" fill="#0057FF"/>
+  <text x="498" y="154" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.5" fill="#1D1C19">0.4090</text>
+  <text x="566" y="154" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.5" fill="#1D1C19">0.3070</text>
+  <text x="632" y="154" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.5" fill="#1D1C19">0.07673</text>
+  <text x="716" y="154" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.5" font-weight="400" fill="#1D1C19">0.0023</text>
+  <rect x="800" y="140" width="88" height="19" rx="9.5" fill="#1D1C19"/>
+  <text x="844" y="153" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="10.2" font-weight="800" fill="#FFFFFF" text-anchor="middle">KEEP</text>
+  <line x1="0" y1="166" x2="920" y2="166" stroke="#C8C1B4" stroke-width="0.9"/>
+  <text x="16" y="187" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.5" font-weight="400" fill="#111111">exp2_decay_008</text>
+  <text x="230" y="187" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.5" fill="#1D1C19">0.08</text>
+  <text x="284" y="187" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="11.5" fill="#1D1C19">No</text>
+  <text x="364" y="187" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.5" font-weight="400" fill="#111111">0.7054</text>
+  <rect x="420" y="178" width="62" height="9" rx="4.5" fill="#DDD6C7"/>
+  <rect x="420" y="178" width="16.1" height="9" rx="4.5" fill="#0057FF"/>
+  <text x="498" y="187" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.5" fill="#1D1C19">0.4109</text>
+  <text x="566" y="187" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.5" fill="#1D1C19">0.3094</text>
+  <text x="632" y="187" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.5" fill="#1D1C19">0.07650</text>
+  <text x="716" y="187" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.5" font-weight="400" fill="#1D1C19">0.0019</text>
+  <rect x="800" y="173" width="88" height="19" rx="9.5" fill="#1D1C19"/>
+  <text x="844" y="186" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="10.2" font-weight="800" fill="#FFFFFF" text-anchor="middle">KEEP</text>
+  <line x1="0" y1="199" x2="920" y2="199" stroke="#C8C1B4" stroke-width="0.9"/>
+  <rect x="0" y="199" width="920" height="33" fill="#EFEADF"/>
+  <text x="16" y="220" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.5" font-weight="400" fill="#111111">exp3_creditvision_8f</text>
+  <text x="230" y="220" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.5" fill="#1D1C19">0.08</text>
+  <text x="284" y="220" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="11.5" fill="#1D1C19">Yes</text>
+  <text x="364" y="220" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.5" font-weight="400" fill="#111111">0.7290</text>
+  <rect x="420" y="211" width="62" height="9" rx="4.5" fill="#DDD6C7"/>
+  <rect x="420" y="211" width="52.7" height="9" rx="4.5" fill="#0057FF"/>
+  <text x="498" y="220" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.5" fill="#1D1C19">0.4580</text>
+  <text x="566" y="220" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.5" fill="#1D1C19">0.3577</text>
+  <text x="632" y="220" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.5" fill="#1D1C19">0.07481</text>
+  <text x="716" y="220" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.5" font-weight="400" fill="#1D1C19">0.0037</text>
+  <rect x="800" y="206" width="88" height="19" rx="9.5" fill="#1D1C19"/>
+  <text x="844" y="219" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="10.2" font-weight="800" fill="#FFFFFF" text-anchor="middle">KEEP</text>
+  <line x1="0" y1="232" x2="920" y2="232" stroke="#C8C1B4" stroke-width="0.9"/>
+  <text x="16" y="253" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.5" font-weight="400" fill="#111111">exp4_cv_pava_mono</text>
+  <text x="230" y="253" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.5" fill="#1D1C19">0.08</text>
+  <text x="284" y="253" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="11.5" fill="#1D1C19">PAVA</text>
+  <text x="364" y="253" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.5" font-weight="400" fill="#111111">0.7290</text>
+  <rect x="420" y="244" width="62" height="9" rx="4.5" fill="#DDD6C7"/>
+  <rect x="420" y="244" width="52.7" height="9" rx="4.5" fill="#0057FF"/>
+  <text x="498" y="253" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.5" fill="#1D1C19">0.4580</text>
+  <text x="566" y="253" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.5" fill="#1D1C19">0.3576</text>
+  <text x="632" y="253" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.5" fill="#1D1C19">0.07481</text>
+  <text x="716" y="253" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.5" font-weight="400" fill="#1D1C19">0.0039</text>
+  <rect x="800" y="239" width="88" height="19" rx="9.5" fill="#1D1C19"/>
+  <text x="844" y="252" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="10.2" font-weight="800" fill="#FFFFFF" text-anchor="middle">KEEP</text>
+  <line x1="0" y1="265" x2="920" y2="265" stroke="#C8C1B4" stroke-width="0.9"/>
+  <rect x="0" y="265" width="920" height="33" fill="#EFEADF"/>
+  <text x="16" y="286" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.5" font-weight="400" fill="#111111">exp5_cv_pava_ridge_2</text>
+  <text x="230" y="286" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.5" fill="#1D1C19">0.08</text>
+  <text x="284" y="286" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="11.5" fill="#1D1C19">PAVA</text>
+  <text x="364" y="286" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.5" font-weight="400" fill="#111111">0.7290</text>
+  <rect x="420" y="277" width="62" height="9" rx="4.5" fill="#DDD6C7"/>
+  <rect x="420" y="277" width="52.7" height="9" rx="4.5" fill="#0057FF"/>
+  <text x="498" y="286" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.5" fill="#1D1C19">0.4581</text>
+  <text x="566" y="286" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.5" fill="#1D1C19">0.3584</text>
+  <text x="632" y="286" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.5" fill="#1D1C19">0.07481</text>
+  <text x="716" y="286" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.5" font-weight="400" fill="#1D1C19">0.0038</text>
+  <rect x="800" y="272" width="88" height="19" rx="9.5" fill="#1D1C19"/>
+  <text x="844" y="285" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="10.2" font-weight="800" fill="#FFFFFF" text-anchor="middle">KEEP</text>
+  <line x1="0" y1="298" x2="920" y2="298" stroke="#C8C1B4" stroke-width="0.9"/>
+  <text x="16" y="319" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.5" font-weight="400" fill="#111111">exp6_cv_pava_ridge_10</text>
+  <text x="230" y="319" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.5" fill="#1D1C19">0.08</text>
+  <text x="284" y="319" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="11.5" fill="#1D1C19">PAVA</text>
+  <text x="364" y="319" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.5" font-weight="400" fill="#111111">0.7293</text>
+  <rect x="420" y="310" width="62" height="9" rx="4.5" fill="#DDD6C7"/>
+  <rect x="420" y="310" width="53.2" height="9" rx="4.5" fill="#0057FF"/>
+  <text x="498" y="319" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.5" fill="#1D1C19">0.4585</text>
+  <text x="566" y="319" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.5" fill="#1D1C19">0.3561</text>
+  <text x="632" y="319" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.5" fill="#1D1C19">0.07480</text>
+  <text x="716" y="319" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.5" font-weight="400" fill="#1D1C19">0.0038</text>
+  <rect x="800" y="305" width="88" height="19" rx="9.5" fill="#1D1C19"/>
+  <text x="844" y="318" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="10.2" font-weight="800" fill="#FFFFFF" text-anchor="middle">KEEP</text>
+  <line x1="0" y1="331" x2="920" y2="331" stroke="#C8C1B4" stroke-width="0.9"/>
+  <rect x="0" y="331" width="920" height="33" fill="#EFEADF"/>
+  <text x="16" y="352" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.5" font-weight="400" fill="#111111">exp7_cv_lam_0085</text>
+  <text x="230" y="352" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.5" fill="#1D1C19">0.085</text>
+  <text x="284" y="352" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="11.5" fill="#1D1C19">PAVA</text>
+  <text x="364" y="352" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.5" font-weight="400" fill="#111111">0.7292</text>
+  <rect x="420" y="343" width="62" height="9" rx="4.5" fill="#DDD6C7"/>
+  <rect x="420" y="343" width="53.0" height="9" rx="4.5" fill="#0057FF"/>
+  <text x="498" y="352" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.5" fill="#1D1C19">0.4585</text>
+  <text x="566" y="352" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.5" fill="#1D1C19">0.3579</text>
+  <text x="632" y="352" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.5" fill="#1D1C19">0.07476</text>
+  <text x="716" y="352" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.5" font-weight="400" fill="#1D1C19">0.0037</text>
+  <rect x="800" y="338" width="88" height="19" rx="9.5" fill="#9A948A"/>
+  <text x="844" y="351" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="10.2" font-weight="800" fill="#FFFFFF" text-anchor="middle">DROP</text>
+  <line x1="0" y1="364" x2="920" y2="364" stroke="#C8C1B4" stroke-width="0.9"/>
+  <rect x="0" y="364" width="920" height="33" fill="#E3F2EC"/>
+  <text x="16" y="385" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.5" font-weight="700" fill="#111111">exp8_cv_lam_010</text>
+  <text x="230" y="385" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.5" fill="#1D1C19">0.10</text>
+  <text x="284" y="385" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="11.5" fill="#1D1C19">PAVA</text>
+  <text x="364" y="385" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.5" font-weight="700" fill="#111111">0.7299</text>
+  <rect x="420" y="376" width="62" height="9" rx="4.5" fill="#DDD6C7"/>
+  <rect x="420" y="376" width="54.1" height="9" rx="4.5" fill="#008A64"/>
+  <text x="498" y="385" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.5" fill="#1D1C19">0.4598</text>
+  <text x="566" y="385" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.5" fill="#1D1C19">0.3602</text>
+  <text x="632" y="385" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.5" fill="#1D1C19">0.07472</text>
+  <text x="716" y="385" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.5" font-weight="700" fill="#008A64">0.0039</text>
+  <rect x="800" y="371" width="88" height="19" rx="9.5" fill="#008A64"/>
+  <text x="844" y="384" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="10.2" font-weight="800" fill="#FFFFFF" text-anchor="middle">Best Full</text>
+  <line x1="0" y1="397" x2="920" y2="397" stroke="#111111" stroke-width="1.8"/>
+  <rect x="0" y="397" width="920" height="33" fill="#FDECE6"/>
+  <text x="16" y="418" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.5" font-weight="700" fill="#111111">exp9_ri_kgb_censored</text>
+  <text x="230" y="418" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.5" fill="#1D1C19">0.10</text>
+  <text x="284" y="418" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="11.5" fill="#1D1C19">KGB</text>
+  <text x="364" y="418" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.5" font-weight="700" fill="#111111">0.7269</text>
+  <rect x="420" y="409" width="62" height="9" rx="4.5" fill="#DDD6C7"/>
+  <rect x="420" y="409" width="49.4" height="9" rx="4.5" fill="#FF4500"/>
+  <text x="498" y="418" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.5" fill="#1D1C19">0.4538</text>
+  <text x="566" y="418" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.5" fill="#1D1C19">0.3544</text>
+  <text x="632" y="418" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.5" fill="#1D1C19">0.07543</text>
+  <text x="716" y="418" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.5" font-weight="700" fill="#FF4500">0.2976</text>
+  <rect x="800" y="404" width="88" height="19" rx="9.5" fill="#FF4500"/>
+  <text x="844" y="417" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="10.2" font-weight="800" fill="#FFFFFF" text-anchor="middle">Drift Fail</text>
+  <line x1="0" y1="430" x2="920" y2="430" stroke="#C8C1B4" stroke-width="0.9"/>
+  <text x="16" y="451" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.5" font-weight="400" fill="#111111">exp10_ri_fuzzy_augment</text>
+  <text x="230" y="451" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.5" fill="#1D1C19">0.10</text>
+  <text x="284" y="451" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="11.5" fill="#1D1C19">Fuzzy</text>
+  <text x="364" y="451" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.5" font-weight="400" fill="#111111">0.7269</text>
+  <rect x="420" y="442" width="62" height="9" rx="4.5" fill="#DDD6C7"/>
+  <rect x="420" y="442" width="49.4" height="9" rx="4.5" fill="#0057FF"/>
+  <text x="498" y="451" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.5" fill="#1D1C19">0.4538</text>
+  <text x="566" y="451" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.5" fill="#1D1C19">0.3544</text>
+  <text x="632" y="451" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.5" fill="#1D1C19">0.07543</text>
+  <text x="716" y="451" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.5" font-weight="400" fill="#1D1C19">0.0036</text>
+  <rect x="800" y="437" width="88" height="19" rx="9.5" fill="#0057FF"/>
+  <text x="844" y="450" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="10.2" font-weight="800" fill="#FFFFFF" text-anchor="middle">RI-Fuzzy</text>
+  <line x1="0" y1="463" x2="920" y2="463" stroke="#C8C1B4" stroke-width="0.9"/>
+  <rect x="0" y="463" width="920" height="33" fill="#E3F2EC"/>
+  <text x="16" y="484" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.5" font-weight="700" fill="#111111">exp11_ri_parceling</text>
+  <text x="230" y="484" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.5" fill="#1D1C19">0.10</text>
+  <text x="284" y="484" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="11.5" fill="#1D1C19">Parcel</text>
+  <text x="364" y="484" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.5" font-weight="700" fill="#111111">0.7277</text>
+  <rect x="420" y="475" width="62" height="9" rx="4.5" fill="#DDD6C7"/>
+  <rect x="420" y="475" width="50.7" height="9" rx="4.5" fill="#008A64"/>
+  <text x="498" y="484" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.5" fill="#1D1C19">0.4554</text>
+  <text x="566" y="484" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.5" fill="#1D1C19">0.3545</text>
+  <text x="632" y="484" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.5" fill="#1D1C19">0.07508</text>
+  <text x="716" y="484" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.5" font-weight="700" fill="#008A64">0.0032</text>
+  <rect x="800" y="470" width="88" height="19" rx="9.5" fill="#008A64"/>
+  <text x="844" y="483" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="10.2" font-weight="800" fill="#FFFFFF" text-anchor="middle">RI Fixed</text>
+  <line x1="0" y1="496" x2="920" y2="496" stroke="#C8C1B4" stroke-width="0.9"/>
+  <text x="16" y="522" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="11.5" fill="#55524C">Top 10% risk decile captures 31.72% of all future defaults (3.17x lift). 30% applicant censoring spikes PSI to 0.2976; parceling RI restores PSI to 0.0032.</text>
+</svg>

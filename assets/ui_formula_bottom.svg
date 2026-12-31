@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="318" viewBox="0 0 920 318" role="img">
+  <title>Formula Disclaimer and Notation Legend</title>
+  <rect x="0" y="0" width="920" height="318" fill="#111111"/>
+  <rect x="0" y="0" width="8" height="318" fill="#FF4500"/>
+  <text x="36" y="34" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="13" font-weight="400" fill="#C8C1B4" text-anchor="start" font-style="italic">
+    <tspan x="36" dy="0">Note: This is a hypothetical formula of how the RBI CIBIL system should work based on external</tspan>
+    <tspan x="36" dy="19">observations, not TransUnion CIBIL&#x27;s proprietary production code.</tspan>
+  </text>
+  <line x1="36" y1="70" x2="884" y2="70" stroke="#333333" stroke-width="1"/>
+  <text x="36" y="96" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="11" font-weight="800" fill="#4DA6FF" letter-spacing="1.6">WHAT THE MATHEMATICAL NOTATION MEANS</text>
+  <rect x="36.0" y="110" width="415.0" height="62" fill="#1B1B1B" stroke="#2A2A2A" stroke-width="1"/>
+  <rect x="36.0" y="110" width="3" height="62" fill="#0057FF"/>
+  <text x="48.0" y="128" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11" font-weight="700" fill="#F6F2E9">Score_i &amp; clip/round</text>
+  <text x="48.0" y="146" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="11.3" font-weight="400" fill="#E2DDD2" text-anchor="start">
+    <tspan x="48.0" dy="0">Final 300 to 900 integer for borrower i. clip and round keep</tspan>
+    <tspan x="48.0" dy="15.5">extreme odds inside bureau bounds.</tspan>
+  </text>
+  <rect x="469.0" y="110" width="415.0" height="62" fill="#1B1B1B" stroke="#2A2A2A" stroke-width="1"/>
+  <rect x="469.0" y="110" width="3" height="62" fill="#0057FF"/>
+  <text x="481.0" y="128" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11" font-weight="700" fill="#F6F2E9">474.25 &amp; 57.71 (PDO)</text>
+  <text x="481.0" y="146" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="11.3" font-weight="400" fill="#E2DDD2" text-anchor="start">
+    <tspan x="481.0" dy="0">Scaling knobs setting 700 at 50:1 good-to-bad odds and making</tspan>
+    <tspan x="481.0" dy="15.5">every +40 pts double repayment odds.</tspan>
+  </text>
+  <rect x="36.0" y="178" width="415.0" height="62" fill="#1B1B1B" stroke="#2A2A2A" stroke-width="1"/>
+  <rect x="36.0" y="178" width="3" height="62" fill="#0057FF"/>
+  <text x="48.0" y="196" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11" font-weight="700" fill="#F6F2E9">eta_i (Total Log-Odds)</text>
+  <text x="48.0" y="214" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="11.3" font-weight="400" fill="#E2DDD2" text-anchor="start">
+    <tspan x="48.0" dy="0">Borrower repayment log-odds; starts at +3.055 (a 4.5% market</tspan>
+    <tspan x="48.0" dy="15.5">baseline 24-month default prior).</tspan>
+  </text>
+  <rect x="469.0" y="178" width="415.0" height="62" fill="#1B1B1B" stroke="#2A2A2A" stroke-width="1"/>
+  <rect x="469.0" y="178" width="3" height="62" fill="#0057FF"/>
+  <text x="481.0" y="196" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11" font-weight="700" fill="#F6F2E9">WoE(.) (Weight of Evidence)</text>
+  <text x="481.0" y="214" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="11.3" font-weight="400" fill="#E2DDD2" text-anchor="start">
+    <tspan x="481.0" dy="0">Log-odds shift per feature bucket: positive means safer than</tspan>
+    <tspan x="481.0" dy="15.5">average, negative means riskier.</tspan>
+  </text>
+  <rect x="36.0" y="246" width="415.0" height="62" fill="#1B1B1B" stroke="#2A2A2A" stroke-width="1"/>
+  <rect x="36.0" y="246" width="3" height="62" fill="#0057FF"/>
+  <text x="48.0" y="264" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11" font-weight="700" fill="#F6F2E9">D_i, CUR_max, CUR_agg</text>
+  <text x="48.0" y="282" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="11.3" font-weight="400" fill="#E2DDD2" text-anchor="start">
+    <tspan x="48.0" dy="0">D_i fades late bills over time (rate 0.08/mo). CUR tracks</tspan>
+    <tspan x="48.0" dy="15.5">highest single-card vs total limit used.</tspan>
+  </text>
+  <rect x="469.0" y="246" width="415.0" height="62" fill="#1B1B1B" stroke="#2A2A2A" stroke-width="1"/>
+  <rect x="469.0" y="246" width="3" height="62" fill="#0057FF"/>
+  <text x="481.0" y="264" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11" font-weight="700" fill="#F6F2E9">m_6m, T/R, Enq_90d, PD_i</text>
+  <text x="481.0" y="282" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="11.3" font-weight="400" fill="#E2DDD2" text-anchor="start">
+    <tspan x="481.0" dy="0">6-month balance slope, full-pay ratio, 90-day hard checks, and</tspan>
+    <tspan x="481.0" dy="15.5">24-month 90+ DPD default chance.</tspan>
+  </text>
+</svg>

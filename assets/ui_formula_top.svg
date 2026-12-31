@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="282" viewBox="0 0 920 282" role="img">
+  <title>Core CIBIL Scoring Formula</title>
+  <rect x="0" y="0" width="920" height="282" fill="#111111"/>
+  <rect x="0" y="0" width="8" height="282" fill="#FF4500"/>
+  <text x="36" y="38" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="11.5" font-weight="800" fill="#FF4500" letter-spacing="1.8">THE CORE SCORING FORMULA (PLAIN ENGLISH)</text>
+  <text x="36" y="88" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="29" font-weight="900" fill="#F6F2E9" letter-spacing="-0.6">CIBIL Score  =  474  +  58  ×  (Your Credit Health Points)</text>
+  <line x1="36" y1="112" x2="884" y2="112" stroke="#333333" stroke-width="1"/>
+  <rect x="36.0" y="132" width="272.0" height="82" rx="3" fill="#1B1B1B" stroke="#2E2E2E" stroke-width="1"/>
+  <rect x="36.0" y="132" width="272.0" height="3" fill="#FF4500"/>
+  <text x="50.0" y="158" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11" font-weight="700" fill="#FF4500">474  BASE ANCHOR</text>
+  <text x="50.0" y="178" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="400" fill="#E2DDD2" text-anchor="start">
+    <tspan x="50.0" dy="0">Scaling intercept that pegs a 700</tspan>
+    <tspan x="50.0" dy="17.5">score to exactly 50-to-1 repayment</tspan>
+    <tspan x="50.0" dy="17.5">odds.</tspan>
+  </text>
+  <rect x="324.0" y="132" width="272.0" height="82" rx="3" fill="#1B1B1B" stroke="#2E2E2E" stroke-width="1"/>
+  <rect x="324.0" y="132" width="272.0" height="3" fill="#4DA6FF"/>
+  <text x="338.0" y="158" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11" font-weight="700" fill="#4DA6FF">58  ODDS MULTIPLIER</text>
+  <text x="338.0" y="178" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="400" fill="#E2DDD2" text-anchor="start">
+    <tspan x="338.0" dy="0">Points per unit of log-odds (40 /</tspan>
+    <tspan x="338.0" dy="17.5">ln 2). Every +40 points halves</tspan>
+    <tspan x="338.0" dy="17.5">default odds.</tspan>
+  </text>
+  <rect x="612.0" y="132" width="272.0" height="82" rx="3" fill="#1B1B1B" stroke="#2E2E2E" stroke-width="1"/>
+  <rect x="612.0" y="132" width="272.0" height="3" fill="#2ED49E"/>
+  <text x="626.0" y="158" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11" font-weight="700" fill="#2ED49E">CREDIT HEALTH POINTS</text>
+  <text x="626.0" y="178" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="400" fill="#E2DDD2" text-anchor="start">
+    <tspan x="626.0" dy="0">Starts at ~3.06 (4.5% market</tspan>
+    <tspan x="626.0" dy="17.5">default prior), then shifts across</tspan>
+    <tspan x="626.0" dy="17.5">8 WoE signals.</tspan>
+  </text>
+  <text x="36" y="240" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="400" fill="#A8A399" text-anchor="start">
+    <tspan x="36" dy="0">Final score is clipped and rounded to an integer inside 300 to 900. Five buckets drive the total: Payment History</tspan>
+    <tspan x="36" dy="18">(~35%), Utilization (~30%), Age (~15%), Mix (~10%), and Enquiries (~10%).</tspan>
+  </text>
+</svg>

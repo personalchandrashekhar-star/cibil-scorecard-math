@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="290" viewBox="0 0 920 290" role="img">
+  <title>Global Credit Bureau Comparison</title>
+  <rect x="0" y="0" width="920" height="290" fill="#F6F2E9"/>
+  <text x="12" y="24" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="11" font-weight="800" fill="#55524C" letter-spacing="1.2">COUNTRY</text>
+  <text x="240" y="24" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="11" font-weight="800" fill="#55524C" letter-spacing="1.2">SCORE SCALE</text>
+  <text x="455" y="24" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="11" font-weight="800" fill="#55524C" letter-spacing="1.2">UPDATE SPEED</text>
+  <text x="665" y="24" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="11" font-weight="800" fill="#55524C" letter-spacing="1.2">BAD MARKS STAY</text>
+  <line x1="0" y1="36" x2="920" y2="36" stroke="#111111" stroke-width="2"/>
+  <rect x="0" y="40" width="920" height="48" fill="#FDECE6"/>
+  <rect x="0" y="40" width="4" height="48" fill="#FF4500"/>
+  <text x="14" y="69" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="14" font-weight="800" fill="#111111">India (CIBIL)</text>
+  <text x="240" y="69" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="12.5" fill="#1D1C19">300 to 900</text>
+  <rect x="455" y="52" width="136" height="24" rx="12" fill="#FF4500"/>
+  <text x="523" y="68" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="12" font-weight="800" fill="#FFFFFF" text-anchor="middle">Weekly (4x/mo)</text>
+  <text x="665" y="69" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="13.5" font-weight="700" fill="#1D1C19">Up to 7 years</text>
+  <line x1="0" y1="88" x2="920" y2="88" stroke="#C8C1B4" stroke-width="1"/>
+  <text x="14" y="117" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="14" font-weight="600" fill="#111111">United States (FICO)</text>
+  <text x="240" y="117" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="12.5" fill="#1D1C19">300 to 850</text>
+  <text x="455" y="117" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="13.5" fill="#1D1C19">Monthly</text>
+  <text x="665" y="117" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="13.5" font-weight="400" fill="#1D1C19">7 yrs (10 yrs bankruptcy)</text>
+  <line x1="0" y1="136" x2="920" y2="136" stroke="#C8C1B4" stroke-width="1"/>
+  <rect x="0" y="136" width="920" height="48" fill="#EFEADF"/>
+  <text x="14" y="165" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="14" font-weight="600" fill="#111111">Germany (SCHUFA)</text>
+  <text x="240" y="165" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="12.5" fill="#1D1C19">100 to 999</text>
+  <text x="455" y="165" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="13.5" fill="#1D1C19">Event / quarterly</text>
+  <text x="665" y="165" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="13.5" font-weight="400" fill="#1D1C19">3 yrs default focus</text>
+  <line x1="0" y1="184" x2="920" y2="184" stroke="#C8C1B4" stroke-width="1"/>
+  <text x="14" y="213" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="14" font-weight="600" fill="#111111">United Kingdom</text>
+  <text x="240" y="213" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="12.5" fill="#1D1C19">0 to 999 / 1,000 / 710</text>
+  <text x="455" y="213" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="13.5" fill="#1D1C19">Monthly</text>
+  <text x="665" y="213" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="13.5" font-weight="400" fill="#1D1C19">6 years</text>
+  <line x1="0" y1="232" x2="920" y2="232" stroke="#C8C1B4" stroke-width="1"/>
+  <rect x="0" y="232" width="920" height="48" fill="#EFEADF"/>
+  <text x="14" y="261" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="14" font-weight="600" fill="#111111">China (PBOC CRC)</text>
+  <text x="240" y="261" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="12.5" fill="#1D1C19">State record + bureaus</text>
+  <text x="455" y="261" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="13.5" fill="#1D1C19">Periodic feeds</text>
+  <text x="665" y="261" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="13.5" font-weight="700" fill="#1D1C19">5 years hard cap</text>
+  <line x1="0" y1="280" x2="920" y2="280" stroke="#111111" stroke-width="2"/>
+</svg>

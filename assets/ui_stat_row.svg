@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="136" viewBox="0 0 920 136" role="img">
+  <title>Key CIBIL Metrics Summary</title>
+  <rect x="0" y="0" width="920" height="136" fill="#F6F2E9"/>
+  <line x1="0" y1="1.5" x2="920" y2="1.5" stroke="#111111" stroke-width="2.5"/>
+  <line x1="0" y1="135" x2="920" y2="135" stroke="#111111" stroke-width="1.5"/>
+  <text x="0.0" y="62" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="38" font-weight="900" fill="#FF4500" letter-spacing="-1.2">300 to 900</text>
+  <text x="0.0" y="88" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="13" font-weight="400" fill="#55524C" text-anchor="start">
+    <tspan x="0.0" dy="0">Main CIBIL scoring scale after 6 months of</tspan>
+    <tspan x="0.0" dy="18">credit history (below that: -1 or 1 to 5).</tspan>
+  </text>
+  <line x1="306.7" y1="22" x2="306.7" y2="114" stroke="#C8C1B4" stroke-width="1"/>
+  <text x="328.7" y="62" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="38" font-weight="900" fill="#111111" letter-spacing="-1.2">+40 pts</text>
+  <text x="328.6666666666667" y="88" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="13" font-weight="400" fill="#55524C" text-anchor="start">
+    <tspan x="328.6666666666667" dy="0">Points to Double the Odds (PDO): every +40</tspan>
+    <tspan x="328.6666666666667" dy="18">pts cuts estimated default odds roughly in</tspan>
+    <tspan x="328.6666666666667" dy="18">half.</tspan>
+  </text>
+  <line x1="613.3" y1="22" x2="613.3" y2="114" stroke="#C8C1B4" stroke-width="1"/>
+  <text x="635.3" y="62" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="38" font-weight="900" fill="#0057FF" letter-spacing="-1.2">7 days</text>
+  <text x="635.3333333333334" y="88" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="13" font-weight="400" fill="#55524C" text-anchor="start">
+    <tspan x="635.3333333333334" dy="0">India&#x27;s July 2026 RBI weekly reporting</tspan>
+    <tspan x="635.3333333333334" dy="18">cadence (9th, 16th, 23rd, and month-end).</tspan>
+  </text>
+</svg>

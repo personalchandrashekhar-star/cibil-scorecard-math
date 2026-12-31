@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="212" viewBox="0 0 920 212" role="img">
+  <title>Quick Credit Glossary</title>
+  <rect x="0" y="0" width="920" height="212" fill="#FFFFFF" stroke="#111111" stroke-width="1.5"/>
+  <text x="24" y="30" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="11.5" font-weight="800" fill="#FF4500" letter-spacing="1.6">QUICK GLOSSARY (NO JARGON LEFT UNEXPLAINED)</text>
+  <line x1="24" y1="42" x2="896" y2="42" stroke="#C8C1B4" stroke-width="1"/>
+  <text x="24.0" y="66" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="13.5" font-weight="800" fill="#111111">DPD (Days Past Due)</text>
+  <text x="24.0" y="84" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="400" fill="#2B2A27" text-anchor="start">
+    <tspan x="24.0" dy="0">How many days late a payment arrived. 000 means on time;</tspan>
+    <tspan x="24.0" dy="17">030, 060, or 090 means one, two, or three months late.</tspan>
+  </text>
+  <text x="472.0" y="66" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="13.5" font-weight="800" fill="#111111">CUR (Credit Utilization)</text>
+  <text x="472.0" y="84" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="400" fill="#2B2A27" text-anchor="start">
+    <tspan x="472.0" dy="0">Share of your total card limit in use. A ₹30,000 bill on</tspan>
+    <tspan x="472.0" dy="17">a ₹1,00,000 limit is 30% utilization. Lower is calmer.</tspan>
+  </text>
+  <text x="24.0" y="130" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="13.5" font-weight="800" fill="#111111">FOIR (Income Ratio)</text>
+  <text x="24.0" y="148" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="400" fill="#2B2A27" text-anchor="start">
+    <tspan x="24.0" dy="0">Share of monthly take-home pay eaten by EMIs. Most</tspan>
+    <tspan x="24.0" dy="17">Indian banks say no past 40% to 50%, even at a 780</tspan>
+    <tspan x="24.0" dy="17">score.</tspan>
+  </text>
+  <text x="472.0" y="130" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="13.5" font-weight="800" fill="#111111">Hard Enquiry (Application Footprint)</text>
+  <text x="472.0" y="148" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="400" fill="#2B2A27" text-anchor="start">
+    <tspan x="472.0" dy="0">Record left when you formally ask a bank for a loan or</tspan>
+    <tspan x="472.0" dy="17">card. Checking your own score never hurts it.</tspan>
+  </text>
+</svg>
