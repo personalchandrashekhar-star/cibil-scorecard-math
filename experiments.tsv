@@ -1,0 +1,10 @@
+experiment	dpd_lam	trended	pava	l2_lambda	oot_auc	gini	ks	brier	ece	psi	status
+exp0_static_4bucket	0.0	False	False	0.5	0.7018	0.4037	0.3049	0.07699	0.00292	0.002	KEEP
+exp1_decay_004	0.04	False	False	0.5	0.7046	0.4091	0.307	0.07673	0.00317	0.0023	KEEP
+exp2_decay_008	0.08	False	False	0.5	0.7055	0.411	0.3101	0.0765	0.00293	0.0019	KEEP
+exp3_creditvision_8f	0.08	True	False	0.5	0.729	0.458	0.3578	0.07481	0.00356	0.0037	KEEP
+exp4_cv_pava_mono	0.08	True	True	0.5	0.729	0.458	0.3577	0.07481	0.00353	0.0039	KEEP
+exp5_cv_pava_ridge_2	0.08	True	True	2.0	0.729	0.4581	0.3585	0.07481	0.004	0.0038	KEEP
+exp6_cv_pava_ridge_10	0.08	True	True	10.0	0.7293	0.4585	0.3562	0.0748	0.00455	0.0038	KEEP
+exp7_cv_lam_0085	0.085	True	True	2.0	0.7292	0.4585	0.3579	0.07476	0.00366	0.0037	DROP
+exp8_cv_lam_010	0.1	True	True	2.0	0.7299	0.4598	0.3603	0.07472	0.00384	0.0039	KEEP
